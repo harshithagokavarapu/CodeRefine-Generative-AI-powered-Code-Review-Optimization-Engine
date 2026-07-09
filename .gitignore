@@ -1,0 +1,5 @@
+# Keep the real API key out of version control
+Config.java
+
+# Compiled Java class files
+*.class
